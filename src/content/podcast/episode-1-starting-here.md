@@ -39,5 +39,5 @@ spotifyEmbedUrl: https://open.spotify.com/embed/episode/1y9qdvQJ8mnss3rDOzJrn5?u
   clipboard-write; encrypted-media; fullscreen; picture-in-picture"
   loading="lazy"></iframe>
 cover: /images/uploads/episode-art.webp
-isSample: true
+isSample: false
 ---
