@@ -33,14 +33,8 @@ description: >-
   TikTok: @rooted.in.grace.ke
 
   Website: www.rootedingrace.co.ke
-publishDate: 2026-01-10
+publishDate: 2027-01-01T06:18:00.000+03:00
 spotifyEmbedUrl: https://open.spotify.com/episode/1y9qdvQJ8mnss3rDOzJrn5?si=WuhLBXfoTp6uomouRvsOvg
 cover: /images/uploads/episode-art.webp
 isSample: true
 ---
-
-This is a sample episode entry so you can see the layout before the real first episode is recorded. Edit or delete it from **/admin → Podcast Episodes**.
-
-In this first conversation, we talk about why "Rooted in Grace" started as a handful of voice notes, what "From the Sidewalk" means, and why mental wellness conversations belong in church spaces, not outside them.
-
-Add your Spotify embed URL, Apple Podcasts link, and YouTube link in the CMS once the episode is live, and this placeholder text can be replaced with real show notes.
