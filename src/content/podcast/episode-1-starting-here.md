@@ -34,7 +34,11 @@ description: >-
 
   Website: www.rootedingrace.co.ke
 publishDate: 2027-01-01T06:18:00.000+03:00
-spotifyEmbedUrl: https://open.spotify.com/episode/1y9qdvQJ8mnss3rDOzJrn5?si=WuhLBXfoTp6uomouRvsOvg
+spotifyEmbedUrl: <iframe data-testid="embed-iframe" style="border-radius:12px"
+  src="https://open.spotify.com/embed/episode/1y9qdvQJ8mnss3rDOzJrn5?utm_source=generator&t=0&si=350cee64219841ed"
+  width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay;
+  clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+  loading="lazy"></iframe>
 cover: /images/uploads/episode-art.webp
 isSample: true
 ---
